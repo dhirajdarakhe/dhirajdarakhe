@@ -1,7 +1,7 @@
 <!-- ───────────── HERO ───────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0f3d5e,100:5BCDEC&height=220&section=header&text=Dhiraj%20Darakhe&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Low-Latency%20C%2B%2B%20%26%20Distributed%20Systems%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="./banner.svg" width="100%" alt="Dhiraj Darakhe, Low-Latency C++ and Distributed Systems Engineer" />
 
 <a href="https://github.com/dhirajdarakhe">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=5BCDEC&center=true&vCenter=true&width=720&lines=Software+Engineer+%40+PubMatic;10M%2B+daily+production+requests+under+strict+SLAs;Lock-free+concurrency+%7C+Multithreading+%7C+IPC;CPU-cycle+%26+memory+optimization+in+C%2B%2B;Codeforces+Expert+%7C+1%2C000%2B+DSA+problems" alt="Typing tagline" />
