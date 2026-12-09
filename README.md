@@ -107,7 +107,7 @@ dhiraj@pubmatic:~/production$ _
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+<!-- <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=dhirajdarakhe&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=5BCDEC&icon_color=5BCDEC" alt="GitHub Stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhirajdarakhe&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=5BCDEC" alt="Top Languages"/>
@@ -115,6 +115,12 @@ dhiraj@pubmatic:~/production$ _
 <img src="https://streak-stats.demolab.com?user=dhirajdarakhe&theme=tokyonight&hide_border=true&background=0D1117&ring=5BCDEC&fire=5BCDEC&currStreakLabel=5BCDEC" alt="Streak Stats" width="620"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhirajdarakhe&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&area=true&area_color=5BCDEC&hide_border=true" alt="Activity Graph" width="100%"/>
+
+</div> -->
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=dhirajdarakhe&theme=tokyonight&hide_border=true&background=0D1117&ring=5BCDEC&fire=5BCDEC&currStreakLabel=5BCDEC" alt="Streak Stats" width="620"/>
 
 </div>
 
